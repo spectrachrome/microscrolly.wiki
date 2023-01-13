@@ -13,5 +13,5 @@ A single full-width text entry looks like this:
 }
 ```
 
-Instead of `text`, the properties `scrub`, `image`, `video` (and soon `map`) can also be used.
+Instead of `text`, the properties `scrub`, `image`, `video` (and soon `map`) can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1).
 
