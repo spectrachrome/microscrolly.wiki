@@ -16,7 +16,7 @@ A single full-width text entry looks like this (basically the same found in [`eo
 
 Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
 
-# Layouts
+## Layouts
 
 A single row may contain up to four units. The following row layouts are supported at the moment:
 
@@ -44,6 +44,8 @@ Now to a more complex example, a Sticky Right layout with a scrubbing video on t
   }
 ]
 ```
+
+## A complete story
 
 As you scroll the text through the viewport, the video plays back. If you reverse the scroll direction, so does the video. As previously mentioned, you can also link to [a `.json` file](https://github.com/spectrachrome/scrub-definition-1/blob/master/scrub.json) instead, which defines the length of an image sequence. The engine will then look for JPEG images in the same directory in the format `0001.jpg` up to the specified number and render them as a sequence.
 
