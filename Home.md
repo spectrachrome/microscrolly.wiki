@@ -28,3 +28,20 @@ Video Scrubbing (full-width) | `4` |  |  | `scrub` | Scrolling position determin
 Sticky Right | `1`, `3` | `text` | `image`, `video` or `scrub` |  | Image, video player or scrubbing on the right, scrolling text on the left |
 Sticky Left | `3`, `1` | `image`, `video` or `scrub` | `text` |  | Image, video player or scrubbing on the left, scrolling text on the right |
 
+Now to a more complex example, a Sticky Right layout with a scrubbing video on the right:
+
+```json
+[
+  {
+    "width": 1,
+    "text": "I am scrolling text on the left side.",
+    "id": "ABC1234567890",
+  },
+  {
+    "width": 3,
+    "scrub": "https://example.com/example.mp4",
+    "id": "CBA0987654321",
+  }
+]
+```
+
