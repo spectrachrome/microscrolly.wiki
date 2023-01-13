@@ -47,7 +47,7 @@ Now to a more complex example, a Sticky Right layout with a scrubbing video on t
 
 As you scroll the text through the viewport, the video plays back. If you reverse the scroll direction, so does the video. As previously mentioned, you can also link to [a `.json` file](https://github.com/spectrachrome/scrub-definition-1/blob/master/scrub.json) instead, which defines the length of an image sequence. The engine will then look for JPEG images in the same directory in the format `0001.jpg` up to the specified number and render them as a sequence.
 
-If we combine the two previous examples in an array, we get a full scrollytelling story that we can hand to the engine! 🎉
+If we combine the two previous examples in an array, we get a full scrollytelling story which we can give to the engine! 🎉
 
 ```json
 [
