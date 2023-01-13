@@ -45,3 +45,5 @@ Now to a more complex example, a Sticky Right layout with a scrubbing video on t
 ]
 ```
 
+As you scroll the text through the viewport, the video plays back. If you reverse the scroll direction, so does the video. Note that, instead of referencing an MP4 video, you can also link to [a `.json` file](https://github.com/spectrachrome/scrub-definition-1/blob/master/scrub.json) which determines the length of an image sequence. The engine will then look for JPEG images in the same directory in the format `0001.jpg` up to the specified number.
+
