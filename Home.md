@@ -5,12 +5,14 @@ This wiki documents how stories for [`microscrolly`](https://github.com/spectrac
 A single full-width text entry looks like this (basically the same found in [`eodash`](https://github.com/eurodatacube/eodash)):
 
 ```json
-{
+[
+  {
     "width": 4,
     "text": "I am a full-width text block",
     "id": "ABC1234567890",
     "title": "FWB1"
-}
+  }
+]
 ```
 
 Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
