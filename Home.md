@@ -47,3 +47,29 @@ Now to a more complex example, a Sticky Right layout with a scrubbing video on t
 
 As you scroll the text through the viewport, the video plays back. If you reverse the scroll direction, so does the video. As previously mentioned, you can also link to [a `.json` file](https://github.com/spectrachrome/scrub-definition-1/blob/master/scrub.json) instead, which defines the length of an image sequence. The engine will then look for JPEG images in the same directory in the format `0001.jpg` up to the specified number and render them as a sequence.
 
+If we combine the two previous examples in an array, we get a full scrollytelling story in the expected format:
+
+```json
+[
+  [
+    {
+      "width": 4,
+      "text": "I am a full-width text block",
+      "id": "ABC1234567890",
+    }
+  ],
+  [
+    {
+      "width": 1,
+      "text": "I am scrolling text on the left side.",
+      "id": "ABC1234567890",
+    },
+    {
+      "width": 3,
+      "scrub": "https://example.com/example.mp4",
+      "id": "CBA0987654321",
+    }
+  ]
+]
+```
+
