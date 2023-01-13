@@ -4,14 +4,26 @@ This wiki documents how stories for [`microscrolly`](https://github.com/spectrac
 
 A single full-width text entry looks like this (basically the same found in [`eodash`](https://github.com/eurodatacube/eodash)):
 
-```
+```json
 {
     "width": 4,
     "text": "I am a full-width text block",
-    "id": "FWB0-1671467175550",
-    "title": "FWB0"
+    "id": "ABC1234567890",
+    "title": "FWB1"
 }
 ```
 
 Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
+
+# Layouts
+
+A single row may contain up to four units. The following row layouts are supported at the moment:
+
+Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | Description |
+--- | --- | --- | --- | --- | --- |
+Full Width Block | `4` |  |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
+Image with Text Overlay | `4` |  |  | `text`, `image` | Image in the background with scrolling text |
+Video Scrubbing (full-width) | `4` |  |  | `scrub` | Scrolling position determines position in video or sequence |
+Sticky Right | `1`, `3` | `text` | `image`, `video` or `scrub` |  | Image, video player or scrubbing on the right, scrolling text on the left |
+Sticky Left | `3`, `1` | `image`, `video` or `scrub` | `text` |  | Image, video player or scrubbing on the left, scrolling text on the right |
 
