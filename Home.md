@@ -10,7 +10,6 @@ A single full-width text entry looks like this (basically the same found in [`eo
     "width": 4,
     "text": "I am a full-width text block",
     "id": "ABC1234567890",
-    "title": "FWB1"
   }
 ]
 ```
