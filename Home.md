@@ -25,8 +25,8 @@ Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | D
 Full Width Block | `4` |  |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
 Image with Text Overlay | `4` |  |  | `text`, `image` | Image in the background with scrolling text |
 Video Scrubbing (full-width) | `4` |  |  | `scrub` | Scrolling position determines position in video or sequence |
-Sticky Right | `1`, `3` | `text` | `image`, `video` or `scrub` |  | Image, video player or scrubbing on the right, scrolling text on the left |
-Sticky Left | `3`, `1` | `image`, `video` or `scrub` | `text` |  | Image, video player or scrubbing on the left, scrolling text on the right |
+Sticky Right | `1`, `3` | `text` | `image`, `iframe`, `video` or `scrub` |  | Media on the right, scrolling text on the left |
+Sticky Left | `3`, `1` | `image`, `iframe`, `video` or `scrub` | `text` |  | Media on the left, scrolling text on the right |
 
 Now to a more complex example, a Sticky Right layout with a scrubbing video on the right:
 
