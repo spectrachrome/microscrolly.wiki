@@ -1,0 +1,1 @@
+This page describes the possible way to lay out content with `microscrolly`.
