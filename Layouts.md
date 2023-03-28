@@ -1,6 +1,6 @@
 This page describes the possible way to lay out content with `microscrolly`.
 
-## Sticky Section
+## Subsection
 
 Provides a container which scrolls into view, goes through its content and then makes space for other content. Best suited for map movements that are synchronized with scrolling text using the timeline format, but can also underlay any other non-interactive media.
 
@@ -76,3 +76,12 @@ The following JSON example shows how a sticky section can be implemented with a 
   }
 ]
 ```
+
+
+## Sticky Left
+
+Pin a media container to the right side of the screen and update its content while text scrolls by on the left side.
+
+## Sticky Right
+
+Pin a media container to the right side of the screen and update its content while text scrolls by on the left side.
