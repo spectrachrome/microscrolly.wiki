@@ -5,3 +5,72 @@ This page describes the possible way to lay out content with `microscrolly`.
 Provides a container which scrolls into view, goes through its content and then makes space for other content. Best suited for map movements that are synchronized with scrolling text using the timeline format, but can also underlay any other non-interactive media.
 
 [sticky.webm](https://user-images.githubusercontent.com/94269527/228190619-2cf42a2c-bcaa-4fe6-89c2-31c215ecef03.webm)
+
+<br />
+
+```json
+[
+  {
+    "width":4,
+    "id":"fwb-intro--1664366589955",
+    "text":"As the winter months descend upon the picturesque city of Graz ...",
+    "title":"FWB-Intro",
+    "mapInfo":{
+      "poi":"AT-AQ5",
+      "baseLayer":"EOxCloudless 2021",
+      "timeline":[
+        {
+          "center":{
+            "lng":15.421371,
+            "lat":46.876668
+          },
+          "zoom":6,
+          "duration":0
+        },
+        {
+          "center":{
+            "lng":15.421371,
+            "lat":47.076668
+          },
+          "time":"2023-01-14",
+          "zoom":11.5,
+          "duration":0.25
+        },
+        {
+          "center":{
+            "lng":15.421371,
+            "lat":47.076668
+          },
+          "zoom":11.6,
+          "times":[
+            "2022-09-08",
+            "2022-10-08",
+            "2022-11-08",
+            "2022-12-08"
+          ],
+          "duration":0.25,
+          "layers":[
+            "Averaged NO2"
+          ]
+        },
+        {
+          "center":{
+            "lng":15.421371,
+            "lat":47.076668
+          },
+          "zoom":11.7,
+          "duration":0.25
+        },
+        {
+          "center":{
+            "lng":15.421371,
+            "lat":47.076668
+          },
+          "zoom":11.7,
+          "duration":0.25
+        }
+      ]
+    }
+  }
+]
+```
