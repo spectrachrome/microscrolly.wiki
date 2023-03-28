@@ -22,6 +22,7 @@ The following JSON example shows how a sticky section can be implemented with a 
       "baseLayer": "EOxCloudless 2021",
       "timeline": [
         {
+          // Set the starting point for our map scrubbing.
           "center": {
             "lng": 15.421371,
             "lat": 46.876668
