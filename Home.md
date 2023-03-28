@@ -1,8 +1,8 @@
 Welcome!
 
-This wiki documents how stories for [`microscrolly`](https://github.com/spectrachrome/microscrolly) are defined in JSON. The format loosely resembles the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash), especially regarding the two-dimensional array structure and the widths of individual blocks, but there are a few features setting it apart from them.
+This wiki documents how stories for [`microscrolly`](https://github.com/spectrachrome/microscrolly) are defined in JSON. The format is a superset of the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash) and adds quite a few new features to the encoding.
 
-A single full-width text entry looks like this (basically the same found in [`eodash`](https://github.com/eurodatacube/eodash)):
+A simple story could look like this:
 
 ```json
 [
