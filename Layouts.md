@@ -8,7 +8,9 @@ Provides a container which scrolls into view, goes through its content and then 
 
 <br />
 
-If multiple consecutive sticky right layouts (1-3) are found, and each of them contains a map, then a subsection (as seen above) will be rendered instead. Each of the text sections should only contain one paragraph. This results in a scrollable subsection which interpolates its map values for a smooth transition between paragraphs.
+If multiple consecutive sticky right layouts (1-3) are found, and each of them contains a map, then a subsection (as seen above) will be rendered instead. Each of the text sections should only contain one paragraph. This results in a scrollable subsection which interpolates map values such as center, zoom and layers for a smooth transition between paragraphs.
+
+It is possible to use different indicators for the maps in the 1-3 layouts and the map will update accordingly.
 
 <!--
 The following JSON example shows how a sticky section can be implemented with a map timeline:
