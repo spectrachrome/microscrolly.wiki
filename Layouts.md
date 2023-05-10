@@ -17,6 +17,10 @@ Here is an example of a sticky right layout used in a subsection:
 
 Simply stack them to create subsections.
 
+## 2-2 Subsections
+
+Single rows with symmetric blocks (each having a width of 2) will also be compiled into a small subsection, with the side of text taken into account.
+
 <!--
 The following JSON example shows how a sticky section can be implemented with a map timeline:
 
