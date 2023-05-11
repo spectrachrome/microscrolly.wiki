@@ -2,7 +2,7 @@ Welcome!
 
 This wiki documents how stories for [`microscrolly`](https://github.com/spectrachrome/microscrolly) are defined in JSON. The format is a superset of the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash) and adds quite a few new features to the encoding.
 
-A simple story could look like this:
+A single entry in our story looks like this:
 
 ```json
 [
@@ -16,10 +16,6 @@ A simple story could look like this:
 
 Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
 
-# Layouts
-
-A single row may contain up to four units. The following row layouts are supported at the moment:
-
 Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | Description |
 --- | --- | --- | --- | --- | --- |
 Full Width Block | `4` |  |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
@@ -28,11 +24,7 @@ Video Scrubbing (full-width) | `4` |  |  | `scrub` | Scrolling position determin
 Sticky Right | `1`, `3` | `text` | `image`, `iframe`, `video` or `scrub` |  | Media on the right, scrolling text on the left |
 Sticky Left | `3`, `1` | `image`, `iframe`, `video` or `scrub` | `text` |  | Media on the left, scrolling text on the right |
 
-## Sticky Section
-
-Provides a container which scrolls into view, goes through its content and then makes space for other content. Best suited for map movements that are synchronized with scrolling text using the timeline format, but can also underlay any other non-interactive media.
-
-[sticky.webm](https://user-images.githubusercontent.com/94269527/228190619-2cf42a2c-bcaa-4fe6-89c2-31c215ecef03.webm)
+---
 
 
 Now to a more complex example, a Sticky Right layout with a scrubbing video on the right:
