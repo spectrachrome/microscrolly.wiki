@@ -1,6 +1,6 @@
-Welcome!
+Hey there!
 
-This wiki documents how stories for [`microscrolly`](https://github.com/spectrachrome/microscrolly) are defined in JSON. The format is a superset of the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash) and adds quite a few new features to the encoding.
+This collection of documents outlines how stories for `microscrolly` can be built and how they work. The format loosely resembles the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash), but is tailored specifically to scrollytelling.
 
 A single entry in our story looks like this:
 
