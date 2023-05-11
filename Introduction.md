@@ -1,6 +1,6 @@
 Hey there!
 
-This collection of documents outlines how stories for `microscrolly` can be built and how they work. The format loosely resembles the custom dashboards found in [`eodash`](https://github.com/eurodatacube/eodash), but is tailored specifically to scrollytelling.
+This wiki describes how stories for `microscrolly` work and how they are built using [`eodash`](https://github.com/eurodatacube/eodash)'s custom dashboards.
 
 A single entry in our story looks like this:
 
