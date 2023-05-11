@@ -4,7 +4,7 @@ This wiki describes how stories for `microscrolly` work and how they are built u
 
 ## Layout Overview
 
-The scrollytelling engine allows for a range of different layouts to keep the users entertained while they are consuming stories. The following is an overview of available layouts:
+To keep the users entertained while they are consuming stories, the scrollytelling engine allows for a range of different layouts:
 
 Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | Description |
 --- | --- | --- | --- | --- | --- |
