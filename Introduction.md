@@ -15,16 +15,7 @@ Sticky Left | `3`, `1` | `image`, `iframe`, `video` or `scrub` | `text` |  | Med
 
 
 <!--
-Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
-
-Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | Description |
---- | --- | --- | --- | --- | --- |
-Full Width Block | `4` |  |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
-Image with Text Overlay | `4` |  |  | `text`, `image` | Image in the background with scrolling text |
-Video Scrubbing (full-width) | `4` |  |  | `scrub` | Scrolling position determines position in video or sequence |
-Sticky Right | `1`, `3` | `text` | `image`, `iframe`, `video` or `scrub` |  | Media on the right, scrolling text on the left |
-Sticky Left | `3`, `1` | `image`, `iframe`, `video` or `scrub` | `text` |  | Media on the left, scrolling text on the right |
--->
+Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.-->
 
 ---
 
