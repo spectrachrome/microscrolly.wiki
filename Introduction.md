@@ -2,7 +2,7 @@ Hey there!
 
 This wiki describes how stories for `microscrolly` work and how they are built using [`eodash`](https://github.com/eurodatacube/eodash)'s custom dashboards.
 
-### Layout Overview
+## Layout Overview
 
 Instead of `text`, the properties `scrub`, `image`, `video` can also be used. These take care of the different types of media used in our scrollytelling stories. For scrubbing, either a link to an MP4 video or a link to [a JSON scrubbing definition](https://github.com/spectrachrome/scrub-definition-1) can be used. The scroll position will then determine the position in the video. The `video` property provides a normal video element with controls. Furthermore, this will be soon be complemented by the scrubbable `map` property, which allows zooming and panning to locations based on scroll position.
 
