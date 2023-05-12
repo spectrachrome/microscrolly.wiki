@@ -8,7 +8,7 @@ To keep the users entertained while they are consuming stories, the scrollytelli
 
 Name | Blocks | Properties (Left) | Properties (Right) | Properties (Center) | Description |
 --- | --- | --- | --- | --- | --- |
-Full Width Block | `4` | ![FWB](https://scrollytelling.s3.nl-ams.scw.cloud/fwb.svg) |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
+Full Width Block | `4` | |  | `text` | Markdown text block with expansible section (usual scrolling behavior) |
 Subsection | `4` |  |  | `text`, `image` | Scrolls text over media in a dedicated section which scrolls in and out |
 Sticky Right | `1`, `3` | `text` | `image`, `iframe`, `video` or `scrub` |  | Media on the right, scrolling text on the left |
 Sticky Left | `3`, `1` | `image`, `iframe`, `video` or `scrub` | `text` |  | Media on the left, scrolling text on the right |
